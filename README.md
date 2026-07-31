@@ -1,6 +1,6 @@
 # XOKOL
 
-Sitio corporativo con CMS para agencia creativa, construido con Next.js 15 (App Router, TS), Tailwind y Supabase. Proyecto de aprendizaje siguiendo un curso en Laravel, traducido a este stack.
+Sitio corporativo con CMS para agencia creativa, construido con Next.js 16 (App Router, TS), Tailwind y Supabase. Proyecto de aprendizaje siguiendo un curso en Laravel, traducido a este stack.
 
 Avance y roadmap: [`TODO.md`](./TODO.md)
 
